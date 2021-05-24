@@ -31,7 +31,7 @@ Hur gör man så att vue inte klagar på vue router men även att det fungerar?
 Behöver fortfarande förstå vue router då det inte fungerar i tillämpningen.
 
 18 maj:
-Var hemma sjuk och försov mig
+Var hemma sjuk och inte på meet då jag försov mig
 
 24 maj:
 Lagt till answercard som component så att den likt questioncard kan generera fler, dock fick det programmet att sluta att fungera?
