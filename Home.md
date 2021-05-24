@@ -1,5 +1,8 @@
 Min plan är att göra en hemsida likt StackOverflow eller Quora där man kan ställa frågor som andra svarar på.
 
+![Skiss](https://github.com/NTIJOH-WU2-2021/slutprojekt-wu2-Chiyamii/blob/master/hemsideskiss.png)
+![Skiss](https://github.com/NTIJOH-WU2-2021/slutprojekt-wu2-Chiyamii/blob/master/hemsideskiss2.png)
+
 Frågor till varje tillfälle:
 * Vad har du gjort under dagen?
 * Vad har du lärt dig?
