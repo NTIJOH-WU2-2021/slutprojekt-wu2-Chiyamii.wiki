@@ -41,3 +41,8 @@ Lagt till answercard som component så att den likt questioncard kan generera fl
 Jag vet inte längre vad jag vet och vad jag inte vet...
 Förstår inte filstrukturen och massor av annat... Kommer mitt arbete ge E i alla fall? :')
 Ahhh hjälp ;-;
+
+25 maj:
+Nu "fungerar" answers, dock har jag inte lyckats få dem att genereras under frågan, troligtvis pga felaktig filstruktur. Även lagt till basic styling så att formulären endast syns om en knapp klickas på.
+Jag har nog mitt i natten-klarhet just nu då jag inte har haft lika mycket problem med vue som innan, troligtvis för jag blivit bättre på att felsöka.
+Jag har många frågor... dynamiska routes... components inuti components... värden/funktioner som kan skickas till andra components... hur?  
